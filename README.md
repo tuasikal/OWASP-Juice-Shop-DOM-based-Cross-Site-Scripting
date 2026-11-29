@@ -28,11 +28,6 @@ Dampak
 * Risiko Paparan Sesi dan Data Sensitif: Skrip berbahaya yang dijalankan pada sesi peramban korban dapat berupaya membaca data sisi klien yang dapat diakses (seperti token atau item penyimpanan lokal) maupun melakukan tindakan tidak sah atas nama pengguna, bergantung pada kontrol keamanan peramban dan atribut cookie.
 * Phishing dan Manipulasi Antarmuka Pengguna: Penyerang dapat mengubah konten halaman secara dinamis di dalam DOM atau mengelabui pengguna melalui elemen antarmuka dan jendela dialog palsu.
 
-Rekomendasi Remediasi
-
-* Terapkan pengodean keluaran yang sesuai dengan konteks DOM sebelum menulis data dari parameter q ke dalam halaman atau elemen antarmuka.
-* Hindari penggunaan fungsi atau properti sink DOM yang tidak aman seperti innerHTML untuk merender masukan pengguna secara langsung, dan gunakan API aman seperti textContent untuk konten berbasis teks.
-* Terapkan sanitasi masukan sisi klien menggunakan pustaka sanitasi HTML yang teruji apabila pemformatan kaya memang diperlukan, serta konfigurasikan Content Security Policy (CSP) yang ketat untuk membatasi eksekusi skrip tidak sah.
 
 Log Bukti
 
