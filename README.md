@@ -1,5 +1,8 @@
 # OWASP-Juice-Shop-DOM-based-Cross-Site-Scripting
-DOM-based Cross-Site Scripting (DOM XSS) vulnerability finding and reconnaissance documentation on OWASP Juice Shop.  Setelah diisi, tinggal klik tombol Create repository. Nanti kalau reponya sudah jadi dan siap lanjut, baru kita susun bagian dampak, CWE/OWASP.
+
+Description
+DOM-based Cross-Site Scripting (XSS) is a client-side vulnerability that occurs when a web application processes untrusted data within the browser's Document Object Model (DOM) without proper validation or sanitization. Unlike traditional XSS vulnerabilities that execute on the server, DOM-based XSS exploits client-side JavaScript code that dynamically writes user-controllable data to the page. Attackers can inject malicious scripts through URL parameters, hash fragments, or other client-side sources that are processed by vulnerable JavaScript code, causing the browser to execute arbitrary code in the context of the victim's session.
+
 
 
 # OWASP-Juice-Shop-XSS
