@@ -1,4 +1,4 @@
-OWASP-Juice-Shop-DOM-based-Cross-Site-Scripting
+OWASP-Juice-Shop-DOM-based-Cross-Site-Scripting (XSS)
 
 Deskripsi:
 DOM-based Cross-Site Scripting (XSS) adalah kerentanan di sisi klien yang terjadi ketika aplikasi web memproses data tidak tepercaya di dalam Document Object Model (DOM) peramban tanpa validasi atau sanitasi yang tepat. Berbeda dengan kerentanan XSS tradisional yang dieksekusi di server, DOM-based XSS memanfaatkan kode JavaScript sisi klien yang secara dinamis menulis data yang dapat dikendalikan pengguna ke halaman. Penyerang dapat menyuntikkan skrip berbahaya melalui parameter URL, fragmen hash, atau sumber sisi klien lainnya yang diproses oleh kode JavaScript rentan, sehingga menyebabkan peramban mengeksekusi kode arbitrer dalam konteks sesi korban.
